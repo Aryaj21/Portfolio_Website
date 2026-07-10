@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Arya Jambhorkar — Full-Stack Developer</title>
+<meta name="description" content="Portfolio of Arya Jambhorkar — full-stack developer building web, ML, and telephony systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+<div class="glow glow-1"></div>
+<div class="glow glow-2"></div>
+
+<header class="nav">
+  <a href="#home" class="nav-logo">AJ<span class="dot">.</span></a>
+  <nav class="nav-links">
+    <a href="#home">home</a>
+    <a href="#skills">skills</a>
+    <a href="#work">work</a>
+    <a href="#experience">experience</a>
+    <a href="#contact">contact</a>
+  </nav>
+  <a href="#contact" class="nav-cta">say hi</a>
+  <button class="nav-burger" id="navBurger" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<main id="mobileMenu" class="mobile-menu">
+  <a href="#home">home</a>
+  <a href="#skills">skills</a>
+  <a href="#work">work</a>
+  <a href="#experience">experience</a>
+  <a href="#contact">contact</a>
+</main>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="hero-left">
+    <p class="eyebrow">// full-stack developer, mit manipal</p>
+    <h1 class="hero-title">
+      Arya<br>
+      <span class="accent-green">Jambhorkar</span>
+    </h1>
+    <p class="hero-tag">
+      I build systems end to end — from telephony IVR flows to AI-assisted
+      travel planners. Currently a pre-final year IT student, shipping
+      full-stack, ML, and DevOps work in roughly equal measure.
+    </p>
+    <div class="hero-actions">
+      <a href="#work" class="btn btn-primary">View work</a>
+      <a href="#" class="btn btn-ghost" id="resumeLink">Resume ↗</a>
+    </div>
+    <div class="hero-meta">
+      <div class="meta-item"><span class="meta-num">04</span><span class="meta-label">shipped projects</span></div>
+      <div class="meta-item"><span class="meta-num">02</span><span class="meta-label">internships</span></div>
+      <div class="meta-item"><span class="meta-num">01</span><span class="meta-label">geopolitics publication</span></div>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="terminal" id="terminal">
+      <div class="terminal-bar">
+        <span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span>
+        <span class="terminal-title">arya@devbox — zsh</span>
+      </div>
+      <div class="terminal-body">
+        <p><span class="prompt">arya@devbox</span><span class="path">~/portfolio</span> <span class="dollar">$</span> <span id="typedLine"></span><span class="cursor">▊</span></p>
+        <div id="typedOutput" class="typed-output"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="skills">
+  <p class="section-kicker">$ skills --list --all</p>
+  <h2 class="section-title section-title--skills">SKILLS &amp; EXPERTISE</h2>
+
+  <div class="skills-grid">
+    <article class="skill-card"><span class="skill-icon">R</span><span class="skill-name">React</span></article>
+    <article class="skill-card"><span class="skill-icon">N</span><span class="skill-name">Next.js</span></article>
+    <article class="skill-card"><span class="skill-icon">TS</span><span class="skill-name">TypeScript</span></article>
+    <article class="skill-card"><span class="skill-icon">TW</span><span class="skill-name">Tailwind CSS</span></article>
+    <article class="skill-card"><span class="skill-icon">N</span><span class="skill-name">Node.js</span></article>
+    <article class="skill-card"><span class="skill-icon">Ex</span><span class="skill-name">Express.js</span></article>
+    <article class="skill-card"><span class="skill-icon">PG</span><span class="skill-name">PostgreSQL</span></article>
+    <article class="skill-card"><span class="skill-icon">MO</span><span class="skill-name">MongoDB</span></article>
+    <article class="skill-card"><span class="skill-icon">C/</span><span class="skill-name">C/C++</span></article>
+    <article class="skill-card"><span class="skill-icon">Ru</span><span class="skill-name">Rust</span></article>
+    <article class="skill-card"><span class="skill-icon">Py</span><span class="skill-name">Python</span></article>
+    <article class="skill-card"><span class="skill-icon">JS</span><span class="skill-name">JavaScript</span></article>
+    <article class="skill-card"><span class="skill-icon">So</span><span class="skill-name">Solidity</span></article>
+    <article class="skill-card"><span class="skill-icon">SL</span><span class="skill-name">Solana</span></article>
+    <article class="skill-card"><span class="skill-icon">ET</span><span class="skill-name">Ethereum</span></article>
+    <article class="skill-card"><span class="skill-icon">Do</span><span class="skill-name">Docker</span></article>
+    <article class="skill-card"><span class="skill-icon">Fg</span><span class="skill-name">Figma</span></article>
+    <article class="skill-card"><span class="skill-icon">Ve</span><span class="skill-name">Vercel</span></article>
+    <article class="skill-card"><span class="skill-icon">Fb</span><span class="skill-name">Firebase</span></article>
+    <article class="skill-card"><span class="skill-icon">Su</span><span class="skill-name">Supabase</span></article>
+    <article class="skill-card"><span class="skill-icon">Pr</span><span class="skill-name">Prisma</span></article>
+    <article class="skill-card"><span class="skill-icon">Pm</span><span class="skill-name">Postman</span></article>
+    <article class="skill-card"><span class="skill-icon">Bt</span><span class="skill-name">Bootstrap</span></article>
+    <article class="skill-card"><span class="skill-icon">FM</span><span class="skill-name">Framer Motion</span></article>
+    <article class="skill-card"><span class="skill-icon">My</span><span class="skill-name">MySQL</span></article>
+    <article class="skill-card"><span class="skill-icon">Li</span><span class="skill-name">Linux</span></article>
+    <article class="skill-card"><span class="skill-icon">An</span><span class="skill-name">Anchor</span></article>
+    <article class="skill-card"><span class="skill-icon">W3</span><span class="skill-name">Web3.js</span></article>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="work" class="projects">
+  <p class="section-kicker">$ ls ~/projects</p>
+  <h2 class="section-title">Selected work</h2>
+
+  <div class="project-list">
+
+    <article class="project">
+      <p class="project-path">~/projects/travelsys/</p>
+      <div class="project-body">
+        <h3>TravelSys</h3>
+        <p>
+          A full-stack MERN travel planner with JWT authentication and
+          role-based access control, later upgraded with a Gemini-powered
+          AI itinerary assistant and chatbot. Containerized with Docker
+          and Kubernetes, shipped through a GitHub Actions CI/CD pipeline.
+        </p>
+        <div class="tag-row">
+          <span class="tag">MongoDB</span><span class="tag">Express</span>
+          <span class="tag">React</span><span class="tag">Node.js</span>
+          <span class="tag">Gemini API</span><span class="tag">Docker</span>
+          <span class="tag">Kubernetes</span>
+        </div>
+      </div>
+      <a href="#" class="project-link">Code ↗</a>
+    </article>
+
+    <article class="project">
+      <p class="project-path">~/projects/ivr-otp-auth/</p>
+      <div class="project-body">
+        <h3>IVR System with OTP Auth</h3>
+        <p>
+          An outbound IVR system built from scratch under time pressure —
+          DTMF-based OTP authentication, a two-level voice menu, and full
+          call flow logic wired through the Plivo Voice API.
+        </p>
+        <div class="tag-row">
+          <span class="tag">Python</span><span class="tag">Flask</span>
+          <span class="tag">Plivo Voice API</span><span class="tag">DTMF</span>
+        </div>
+      </div>
+      <a href="#" class="project-link">Code ↗</a>
+    </article>
+
+    <article class="project">
+      <p class="project-path">~/projects/marathi-sentiment/</p>
+      <div class="project-body">
+        <h3>Code-Mixed Marathi–English Sentiment Analysis</h3>
+        <p>
+          A CNN + MuRIL model trained to classify sentiment in code-mixed
+          Marathi-English text — a low-resource NLP problem — reaching
+          87.11% accuracy.
+        </p>
+        <div class="tag-row">
+          <span class="tag">Python</span><span class="tag">CNN</span>
+          <span class="tag">MuRIL</span><span class="tag">NLP</span>
+        </div>
+      </div>
+      <a href="#" class="project-link">Code ↗</a>
+    </article>
+
+    <article class="project">
+      <p class="project-path">~/projects/virtual-stocks/</p>
+      <div class="project-body">
+        <h3>Virtual Stocks Trading App</h3>
+        <p>
+          A simulated stock trading app with real-time price updates,
+          portfolio tracking, and a Firebase backend — built to make
+          market mechanics approachable without real capital at risk.
+        </p>
+        <div class="tag-row">
+          <span class="tag">Flutter</span><span class="tag">Firebase</span>
+        </div>
+      </div>
+      <a href="#" class="project-link">Code ↗</a>
+    </article>
+
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="experience">
+  <p class="section-kicker">$ cat experience.log</p>
+  <h2 class="section-title">Where I've worked</h2>
+
+  <div class="timeline">
+    <div class="timeline-item">
+      <div class="timeline-dot" style="--accent: var(--green)"></div>
+      <div class="timeline-content">
+        <p class="timeline-date">Jun – Jul 2025</p>
+        <h3>National Cancer Institute</h3>
+        <p class="timeline-role">Full-Stack Development Intern</p>
+        <p>Built and shipped a full-stack healthcare platform used for internal workflows.</p>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-dot" style="--accent: var(--pink)"></div>
+      <div class="timeline-content">
+        <p class="timeline-date">2024</p>
+        <h3>Trust Fintech</h3>
+        <p class="timeline-role">Software Development Intern</p>
+        <p>Developed KYC forms and workflows on ASP.NET WebForms for a fintech client.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="beyond">
+    <p class="section-kicker">$ cat beyond.md</p>
+    <div class="beyond-grid">
+      <div class="beyond-item" style="--accent: var(--cyan)">
+        <h4>The Jambhorkar Report</h4>
+        <p>A geopolitics publication I write and run, covering power, economics, and conflict.</p>
+      </div>
+      <div class="beyond-item" style="--accent: var(--green)">
+        <h4>Table Tennis</h4>
+        <p>Represented Nagpur Division at the Maharashtra State Table Tennis Tournament.</p>
+      </div>
+      <div class="beyond-item" style="--accent: var(--pink)">
+        <h4>NCC</h4>
+        <p>Hold an NCC 'A' Certificate.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <div class="contact-terminal">
+    <p class="prompt-line"><span class="prompt">arya@devbox</span><span class="path">~</span> <span class="dollar">$</span> contact --open</p>
+    <h2>Let's build<br><span class="accent-cyan">something together.</span></h2>
+    <p class="contact-sub">Open to internships, collaborations, and interesting problems. Drop a message — I reply fast.</p>
+    <div class="contact-actions">
+      <a href="mailto:youremail@example.com" class="btn btn-primary">Email me</a>
+      <div class="socials">
+        <a href="#" aria-label="GitHub">GitHub</a>
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+        <a href="#" aria-label="Blog">Blog</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>designed &amp; built by Arya Jambhorkar</p>
+  <a href="#home">back to top ↑</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
